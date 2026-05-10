@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pine – Dine, Coffee & More. Specialty kávé, egyedi ízek és brunch Budapesten. Báthory utca 15." />
+  <title>Pine – Dine, Coffee & More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="hu">
+
+
+<!-- ═══════════════════════════════
+     NAVIGATION
+═══════════════════════════════ -->
+<nav class="nav" id="nav">
+
+  <a href="#hero" class="nav-logo" aria-label="Pine kezdőoldal">
+    <div class="nav-logo-icon">
+      <img src="Images/pine_logo.jpg" alt="Pine logó" />
+    </div>
+    <span class="nav-logo-text">Pine</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#about"><span lang-hu>Rólunk</span><span lang-en>About us</span></a></li>
+    <li><a href="#offers"><span lang-hu>Kínálat</span><span lang-en>Offers</span></a></li>
+    <li><a href="#takeaway"><span lang-hu>Elvitelre</span><span lang-en>Take away</span></a></li>
+    <li>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="hu">HU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </li>
+  </ul>
+
+  <button class="hamburger" aria-label="Menü megnyitása">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- overlay & mobile drawer -->
+<div class="overlay"></div>
+<div class="mobile-nav">
+  <a href="#about"><span lang-hu>Rólunk</span><span lang-en>About us</span></a>
+  <a href="#offers"><span lang-hu>Kínálat</span><span lang-en>Offers</span></a>
+  <a href="#takeaway"><span lang-hu>Elvitelre</span><span lang-en>Take away</span></a>
+  <div class="mobile-lang">
+    <button class="mobile-lang-btn active" data-lang="hu">HU</button>
+    <button class="mobile-lang-btn" data-lang="en">EN</button>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════
+     HERO
+═══════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="Images/place_1.jpg" alt="Pine kávézó" />
+  </div>
+
+  <div class="hero-content">
+    <span class="hero-eyebrow">Budapest · Báthory utca 15. · V. kerület</span>
+
+    <h1>
+      <span lang-hu>Ahol a reggel<br><em>igazán kezdődik</em></span>
+      <span lang-en>Where mornings<br><em>truly begin</em></span>
+    </h1>
+
+    <p class="hero-tagline">
+      <span lang-hu>Specialty kávé · egyedi ízek · kézműves finomságok · meghitt légkör</span>
+      <span lang-en>Specialty coffee · unique flavours · handcrafted food · cosy atmosphere</span>
+    </p>
+
+    <div class="hero-actions">
+      <a href="#about" class="btn-outline">
+        <span lang-hu>Rólunk</span>
+        <span lang-en>About us</span>
+      </a>
+      <a href="https://wolt.com/hu/hun/budapest/restaurant/pine-dine-coffee-more"
+         target="_blank" rel="noopener" class="btn-solid">
+        🛵 <span lang-hu>Rendelés Wolton</span><span lang-en>Order on Wolt</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span lang-hu>Görgess</span><span lang-en>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════
+     ABOUT
+═══════════════════════════════ -->
+<section class="about" id="about">
+
+  <div class="about-intro reveal">
+    <span class="section-label">
+      <span lang-hu>A mi történetünk</span>
+      <span lang-en>Our story</span>
+    </span>
+    <h2>
+      <span lang-hu>Természetesen <em>Pine.</em></span>
+      <span lang-en>Naturally <em>Pine.</em></span>
+    </h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="about-panels">
+
+    <!-- Panel 1: History -->
+    <div class="about-panel reveal reveal-delay-1">
+      <div class="about-panel-img">
+        <img src="Images/place_2.jpg" alt="Pine belső tér" />
+      </div>
+      <div class="about-panel-text">
+        <span class="section-label">
+          <span lang-hu>történetünk</span>
+          <span lang-en>history</span>
+        </span>
+        <div class="section-divider left"></div>
+        <h3>
+          <span lang-hu><em>Egy hely</em>, amit hiányoltunk</span>
+          <span lang-en><em>A place</em> we were missing</span>
+        </h3>
+        <p lang-hu>
+          Szerettünk volna egy helyet Budapesten, ahol a minőségi specialty kávé, a barátságos hangulat és az egyedi ízvilág egy fedél alatt találkozik. Ebből az elhatározásból született a Pine – Dine, Coffee & More, Budapest V. kerületének szívében, a Báthory utcán.
+        </p>
+        <p lang-en>
+          We longed for a place in Budapest where quality specialty coffee, a welcoming atmosphere and unique flavours could meet under one roof. From this desire, Pine – Dine, Coffee & More was born, in the heart of Budapest's 5th district, on Báthory Street.
+        </p>
+        <p lang-hu>
+          Nálunk minden részlet számít: a gondosan válogatott kávébaboktól a friss, helyi alapanyagokból készített ételekig. Egy meghitt zugot kínálunk a városban, ahol valóban feltöltődhetsz.
+        </p>
+        <p lang-en>
+          Every detail matters here: from carefully selected coffee beans to food made from fresh, local ingredients. We offer a cosy corner in the city where you can truly recharge.
+        </p>
+      </div>
+    </div>
+
+    <!-- Panel 2: Philosophy (reversed) -->
+    <div class="about-panel reverse reveal reveal-delay-1">
+      <div class="about-panel-img">
+        <img src="Images/place_3.jpg" alt="Pine hangulat" />
+      </div>
+      <div class="about-panel-text">
+        <span class="section-label">
+          <span lang-hu>filozófiánk</span>
+          <span lang-en>our philosophy</span>
+        </span>
+        <div class="section-divider left"></div>
+        <h3>
+          <span lang-hu>Több, mint egy <em>kávézó</em></span>
+          <span lang-en>More than a <em>coffee shop</em></span>
+        </h3>
+        <p lang-hu>
+          A nevünket a fenyőtobozokról kaptuk – a természet legtürelmesebb, leggondosabb alkotásairól. Ugyanilyen odafigyeléssel készítünk el minden egyes italt és fogást, amelyet asztalodra helyezünk.
+        </p>
+        <p lang-en>
+          Our name comes from pine cones – nature's most patient and meticulous creations. We bring the same care and attention to every single drink and dish we place on your table.
+        </p>
+        <p lang-hu>
+          Nálunk nincs rohanás. Csak pillanatok, amelyeket érdemes megélni, és ízek, amelyeket érdemes felfedezni. Legyen szó reggeli granolás tálról, egy gondosan főzött flat white-ról, vagy a különleges Rose Cardamom Latte-nkról.
+        </p>
+        <p lang-en>
+          There is no rush here. Only moments worth living and flavours worth discovering. Whether it's a morning granola bowl, a carefully brewed flat white, or our signature Rose Cardamom Latte.
+        </p>
+      </div>
+    </div>
+
+    <!-- Panel 3: Vision -->
+    <div class="about-panel reveal reveal-delay-1">
+      <div class="about-panel-img">
+        <img src="Images/place_4.jpg" alt="Pine kávé" />
+      </div>
+      <div class="about-panel-text">
+        <span class="section-label">
+          <span lang-hu>jövőképünk</span>
+          <span lang-en>our vision</span>
+        </span>
+        <div class="section-divider left"></div>
+        <h3>
+          <span lang-hu>Folyamatosan <em>fejlődünk</em></span>
+          <span lang-en>Always <em>evolving</em></span>
+        </h3>
+        <p lang-hu>
+          Hisszük, hogy minden elért eredmény csak egy állomás a Pine életében. Folyamatosan azon dolgozunk, hogy még jobb kávékat, még izgalmasabb ételeket és még kellemesebb élményt nyújtsunk vendégeinknek.
+        </p>
+        <p lang-en>
+          We believe every achievement is just a milestone in Pine's journey. We continuously work to bring you even better coffees, even more exciting food, and an even more enjoyable experience.
+        </p>
+        <p lang-hu>
+          A specialty kávékultúra legújabb trendjeit követve, kézműves szemlélettel és vendégszeretettel – célunk, hogy a Pine jóval több legyen, mint egy kiváló kávézó.
+        </p>
+        <p lang-en>
+          Following the latest specialty coffee trends, with a handcrafted approach and genuine hospitality – our goal is to make Pine much more than just a great coffee shop.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════
+     OFFERS / MENU
+═══════════════════════════════ -->
+<section class="offers" id="offers">
+  <div class="offers-inner">
+
+    <div class="offers-header reveal">
+      <span class="section-label">
+        <span lang-hu>Étlap & Italok</span>
+        <span lang-en>Food & Drinks</span>
+      </span>
+      <h2>
+        <span lang-hu>Kínálat</span>
+        <span lang-en>Offers</span>
+      </h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="offers-grid reveal reveal-delay-1">
+
+      <!-- Klasszikus kávék -->
+      <div class="offer-col">
+        <h4><span lang-hu>Klasszikus kávék</span><span lang-en>Classic coffees</span></h4>
+        <ul>
+          <li>Espresso <span class="offer-price">1 068 Ft</span></li>
+          <li>Doppio <span class="offer-price">1 428 Ft</span></li>
+          <li>Americano <span class="offer-price">1 308 Ft</span></li>
+          <li>Cortado <span class="offer-price">1 428 Ft</span></li>
+          <li>Flat White <span class="offer-price">1 668 Ft</span></li>
+          <li>Cappuccino <span class="offer-price">1 668 Ft</span></li>
+          <li>Caffe Latte <span class="offer-price">1 788 Ft</span></li>
+        </ul>
+      </div>
+
+      <!-- Cold Brew & Hideg -->
+      <div class="offer-col">
+        <h4><span lang-hu>Cold Brew & Hideg kávék</span><span lang-en>Cold Brew & Iced</span></h4>
+        <ul>
+          <li>Cold Brew Basic <span class="offer-price">2 028 Ft</span></li>
+          <li>Cold Brew Co-Ferment <span class="offer-price">2 388 Ft</span></li>
+          <li>Cold Brew Tonic <span class="offer-price">2 628 Ft</span></li>
+          <li>Espresso Tonic <span class="offer-price">2 388 Ft</span></li>
+          <li>Espresso Orange <span class="offer-price">2 148 Ft</span></li>
+          <li>Cold Brew <span lang-hu>Limonádé</span><span lang-en>Lemonade</span></li>
+        </ul>
+      </div>
+
+      <!-- Különleges lattéink -->
+      <div class="offer-col">
+        <h4><span lang-hu>Különleges lattéink</span><span lang-en>Signature lattes</span></h4>
+        <ul>
+          <li>Matcha Latte <span class="offer-price">2 100 Ft</span></li>
+          <li>Pinecone Latte <span class="offer-price">1 788 Ft</span></li>
+          <li>Rose Cardamom Latte ⭐ <span class="offer-price">2 028 Ft</span></li>
+          <li>Chai Latte <span class="offer-price">1 908 Ft</span></li>
+          <li>Cascara Latte <span class="offer-price">1 908 Ft</span></li>
+          <li>Dark Hot Chocolate <span class="offer-price">1 668 Ft</span></li>
+        </ul>
+      </div>
+
+      <!-- Teák -->
+      <div class="offer-col">
+        <h4><span lang-hu>Teák</span><span lang-en>Teas</span></h4>
+        <ul>
+          <li><span lang-hu>Kézműves Tea</span><span lang-en>Artisan Tea</span> <span class="offer-price">1 908 Ft</span></li>
+          <li>Chai Tea <span class="offer-price">1 908 Ft</span></li>
+          <li>Cascara Tea <span class="offer-price">1 668 Ft</span></li>
+          <li><span lang-hu>Fenyőrügy Tea 🌲</span><span lang-en>Pine Bud Tea 🌲</span> <span class="offer-price">1 908 Ft</span></li>
+          <li><span lang-hu>Limonádé</span><span lang-en>Lemonade</span> <span class="offer-price">1 548 Ft</span></li>
+          <li><span lang-hu>Frissen préselt narancslé /dl</span><span lang-en>Fresh OJ /dl</span> <span class="offer-price">828 Ft</span></li>
+        </ul>
+      </div>
+
+      <!-- Reggelik -->
+      <div class="offer-col">
+        <h4><span lang-hu>Reggelik & Brunch</span><span lang-en>Breakfast & Brunch</span></h4>
+        <ul>
+          <li>Avocado Toast <span class="offer-price">4 788 Ft</span></li>
+          <li><span lang-hu>Mini Reggeli</span><span lang-en>Mini Breakfast</span> <span class="offer-price">1 908 Ft</span></li>
+          <li><span lang-hu>Maxi Reggeli</span><span lang-en>Maxi Breakfast</span> <span class="offer-price">3 708 Ft</span></li>
+          <li><span lang-hu>Sajtos Sonkás Szendvics</span><span lang-en>Ham & Cheese Sandwich</span> <span class="offer-price">2 388 Ft</span></li>
+          <li><span lang-hu>Vegetáriánus Szendvics</span><span lang-en>Vegetarian Sandwich</span> <span class="offer-price">2 388 Ft</span></li>
+          <li><span lang-hu>Reggeli Granola</span><span lang-en>Breakfast Granola</span> <span class="offer-price">2 148 Ft</span></li>
+        </ul>
+      </div>
+
+      <!-- Desszertek -->
+      <div class="offer-col">
+        <h4><span lang-hu>Desszertek</span><span lang-en>Desserts</span></h4>
+        <ul>
+          <li>
+            <span lang-hu>Házi Tiramisu</span>
+            <span lang-en>Homemade Tiramisu</span>
+            <span class="offer-price">2 628 Ft</span>
+          </li>
+          <li>
+            <span lang-hu>Nyers Vegán Szelet 🌿</span>
+            <span lang-en>Raw Vegan Slice 🌿</span>
+            <span class="offer-price">1 680 Ft</span>
+          </li>
+        </ul>
+      </div>
+
+    </div><!-- /offers-grid -->
+
+    <p class="offers-note reveal reveal-delay-2">
+      <span lang-hu>Teljes étlap és házhozszállítás →</span>
+      <span lang-en>Full menu & delivery →</span>
+      <a href="https://wolt.com/hu/hun/budapest/restaurant/pine-dine-coffee-more" target="_blank" rel="noopener">
+        <span lang-hu>Rendelj a Wolton</span>
+        <span lang-en>Order on Wolt</span>
+      </a>
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════
+     TAKE AWAY
+═══════════════════════════════ -->
+<section class="takeaway" id="takeaway">
+
+  <div class="takeaway-header reveal">
+    <span class="section-label">
+      <span lang-hu>Elvitelre</span>
+      <span lang-en>Take away</span>
+    </span>
+    <h2>
+      <span lang-hu>Ha rendelni szeretnél</span>
+      <span lang-en>If you'd like to order</span>
+    </h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="takeaway-photos reveal reveal-delay-1">
+    <div class="takeaway-photo">
+      <img src="Images/cappuccino.avif" alt="Kávék elvitelre" />
+      <span class="takeaway-photo-label">
+        <span lang-hu>Kávéink elvitelre</span>
+        <span lang-en>Coffee to go</span>
+      </span>
+    </div>
+    <div class="takeaway-photo">
+      <img src="Images/avocado_toast.avif" alt="Ételek elvitelre" />
+      <span class="takeaway-photo-label">
+        <span lang-hu>Ételeink elvitelre</span>
+        <span lang-en>Food to go</span>
+      </span>
+    </div>
+  </div>
+
+  <div class="takeaway-cta reveal reveal-delay-2">
+    <p>
+      <span lang-hu>Ha rendelni szeretnél, vedd fel velünk a kapcsolatot, vagy rendeld meg kínálatunkat a Wolton keresztül!</span>
+      <span lang-en>If you'd like to order, contact us directly or place your order through Wolt!</span>
+    </p>
+    <a href="https://wolt.com/hu/hun/budapest/restaurant/pine-dine-coffee-more"
+       target="_blank" rel="noopener" class="btn-solid">
+      🛵 <span lang-hu>Rendelés Wolton</span><span lang-en>Order on Wolt</span>
+    </a>
+  </div>
+
+</section>
+
+
+<!-- ═══════════════════════════════
+     FOOTER
+═══════════════════════════════ -->
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-icon">
+          <img src="Images/pine_logo.jpg" alt="Pine logó" />
+        </div>
+        <span class="footer-logo-text">Pine</span>
+      </div>
+      <p class="footer-tagline">
+        <span lang-hu>Ahol a reggel igazán kezdődik.<br>Specialty kávé és brunch Budapest szívében.</span>
+        <span lang-en>Where mornings truly begin.<br>Specialty coffee & brunch in the heart of Budapest.</span>
+      </p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/pinecafebudapest/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/p/Pine-Coffee-More-61569669870760/" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://wolt.com/hu/hun/budapest/restaurant/pine-dine-coffee-more" target="_blank" rel="noopener" class="social-icon" aria-label="Wolt">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14.5v-4l3 2-3 2zm0-5l-3-2 3-2v4z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Opening hours -->
+    <div class="footer-col">
+      <h4><span lang-hu>Nyitvatartás</span><span lang-en>Opening hours</span></h4>
+      <div class="footer-hours">
+        <span class="fh-day"><span lang-hu>Hétfő</span><span lang-en>Monday</span></span><span class="fh-time">09:00 – 17:30</span>
+        <span class="fh-day"><span lang-hu>Kedd</span><span lang-en>Tuesday</span></span><span class="fh-time">09:00 – 17:30</span>
+        <span class="fh-day"><span lang-hu>Szerda</span><span lang-en>Wednesday</span></span><span class="fh-time">09:00 – 17:30</span>
+        <span class="fh-day"><span lang-hu>Csütörtök</span><span lang-en>Thursday</span></span><span class="fh-time">09:00 – 17:30</span>
+        <span class="fh-day"><span lang-hu>Péntek</span><span lang-en>Friday</span></span><span class="fh-time">09:00 – 17:30</span>
+        <span class="fh-day"><span lang-hu>Szombat</span><span lang-en>Saturday</span></span><span class="fh-time">09:00 – 17:30</span>
+        <span class="fh-day"><span lang-hu>Vasárnap</span><span lang-en>Sunday</span></span><span class="fh-time fh-closed"><span lang-hu>Zárva</span><span lang-en>Closed</span></span>
+      </div>
+    </div>
+
+    <!-- Find us -->
+    <div class="footer-col">
+      <h4><span lang-hu>Elérhetőség</span><span lang-en>Find us</span></h4>
+      <div class="footer-info">
+        <div class="footer-info-row">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span>Báthory utca 15.,<br>1054 Budapest</span>
+        </div>
+        <div class="footer-info-row">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <a href="tel:+36704330383">+36 70 433 0383</a>
+        </div>
+        <div class="footer-info-row">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <a href="https://www.instagram.com/pinecafebudapest/" target="_blank" rel="noopener">@pinecafebudapest</a>
+        </div>
+        <div class="footer-info-row" style="margin-top:1.2rem;">
+          <a href="https://wolt.com/hu/hun/budapest/restaurant/pine-dine-coffee-more"
+             target="_blank" rel="noopener" class="btn-solid btn-solid-sm">
+            🛵 <span lang-hu>Rendelés Wolton</span><span lang-en>Order on Wolt</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /footer-inner -->
+
+  <div class="footer-bottom">
+    <p>© 2025 Pine – Dine, Coffee & More · Budapest, Báthory utca 15.</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
